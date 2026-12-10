@@ -1,5 +1,5 @@
 # Pro-Hackpad
-My version of a Macropad
+This project is a Macro Pad that can be used for fidgeting and sensory satisfaction. 
 
 ## Preview
 PCB Layout
@@ -13,6 +13,14 @@ PCB Layout
 
 ## Bottom Case
 <img width="1381" height="785" alt="image" src="https://github.com/user-attachments/assets/6bdf4099-7b3c-44bc-b52f-183f8712524b" />
+
+## Features
+- Clicky Keys
+- Fun OLED screen
+- Fun RGB Lights
+
+## Why I made this Project
+I made this Project because this project helps me dip my toes into electronics and PCBs and I like keys that are clicky. 
 
 ## Bill of Materials (BOM)
 
