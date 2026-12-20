@@ -24,16 +24,7 @@ PCB Layout
 - Fun RGB Lights
 
 ## Why I made this Project
-I made this Project because this project helps me dip my toes into electronics and PCBs and I like keys that are clicky. 
-
-## Bill of Materials (BOM)
-
-The following table lists the components required to assemble the project.
-
-
-## Bill of Materials (BOM)
-
-
+I created this project because it gives me an opportunity to explore electronics and PCB design while gaining hands-on experience with building hardware. I also enjoy the satisfying, clicky feel of mechanical keys, which made this project especially interesting to me.
 
 ## Bill of Materials (BOM)
 
