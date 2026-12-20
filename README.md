@@ -14,6 +14,10 @@ PCB Layout
 ## Bottom Case
 <img width="1381" height="785" alt="image" src="https://github.com/user-attachments/assets/6bdf4099-7b3c-44bc-b52f-183f8712524b" />
 
+## Full Assembly
+<img width="561" height="537" alt="image" src="https://github.com/user-attachments/assets/098b98c5-6965-4ce8-a391-3b2bbd69617f" />
+
+
 ## Features
 - Clicky Keys
 - Fun OLED screen
